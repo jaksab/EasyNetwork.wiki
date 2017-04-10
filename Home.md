@@ -1,11 +1,12 @@
 ## Available manuals:
 
-- [Initial setting](https://github.com/)
-- [Using](https://github.com/)
-- [Callback options](https://github.com/)
-- [Progress control](https://github.com/)
-- [Pagination](https://github.com/)
-- [Execution control](https://github.com/)
+- [Setup](https://github.com/jaksab/EasyNetwork/wiki/0.-Setup)
+- [Initial setting](https://github.com/jaksab/EasyNetwork/wiki/1.-Initial-setting)
+- [Using](https://github.com/jaksab/EasyNetwork/wiki/2.-Using)
+- [Callback options](https://github.com/jaksab/EasyNetwork/wiki/3.-Callback-options)
+- [Progress control](https://github.com/jaksab/EasyNetwork/wiki/4.-Progress-control)
+- [Pagination](https://github.com/jaksab/EasyNetwork/wiki/5.-Pagination)
+- [Execution control](https://github.com/jaksab/EasyNetwork/wiki/6.-Execution-control)
 
 
 For other questions please contact the author: jaksab2@mail.ru
